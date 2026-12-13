@@ -1,0 +1,32 @@
+{
+  "title": "NIST PQC Round 2 Small-Prime Signature Circuits (CROSS, LESS, SDitH, & PERK): Zero-NOT Boolean Netlists over F_127, F_251, F_509, and F_1021",
+  "upload_type": "software",
+  "description": "Forty-four exhaustively verified zero-NOT straight-line Boolean circuits over {AND, XOR, XNOR} (0 NOT, 0 dead gates) for core finite-field arithmetic and restricted-group exponentiation in NIST PQC Additional Digital Signatures Round 2 candidates CROSS (F_127, F_509), LESS (F_127), SDitH (F_251), and PERK (F_1021).",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.0.0",
+  "keywords": [
+    "post-quantum cryptography",
+    "CROSS",
+    "LESS",
+    "SDitH",
+    "PERK",
+    "Boolean circuits",
+    "finite fields",
+    "Mersenne prime",
+    "zero-NOT"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/pqc-cross-less-sdith-perk-boolean-circuits/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

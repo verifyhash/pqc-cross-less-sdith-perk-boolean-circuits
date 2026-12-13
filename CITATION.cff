@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these verified mathematical artifacts, please cite this release."
+title: "NIST PQC Round 2 Small-Prime Signature Circuits (CROSS, LESS, SDitH, & PERK): Zero-NOT Boolean Netlists over F_127, F_251, F_509, and F_1021"
+type: software
+authors:
+  - name: "VerifyHash"
+version: "1.0.0"
+date-released: "2026-12-13"
+license: MIT
+repository-code: "https://github.com/verifyhash/pqc-cross-less-sdith-perk-boolean-circuits"
+doi: "10.5281/zenodo.25139694"
